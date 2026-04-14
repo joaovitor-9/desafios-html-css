@@ -1,0 +1,23 @@
+nav {
+    background-color: #1a1a2e;
+    padding: 10px;
+    font-family: sans-serif;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+}
+nav a:hover {
+    background-color: #4facfe;
+    border-radius: 5px;
+}

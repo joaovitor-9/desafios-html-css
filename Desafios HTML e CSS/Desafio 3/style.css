@@ -1,0 +1,19 @@
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.cor {
+    width: 100px;
+    height: 100px;
+    border-radius: 8px;
+    transition: transform 0.1s;
+}
+.cor:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
